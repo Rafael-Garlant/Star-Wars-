@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes do Filme</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Audiowide&family=Roboto:wght@400;700&display=swap" />
+  <link rel="stylesheet" href="assets/css/details.css" />
+  <link rel="shortcut icon" href="assets/img/favicon.ico" type="image/x-icon">
+
+</head>
+
+<body class="star-wars-background">
+  <div class="container details-container">
+    <h1 class="film-title-detail" id="film-title">Carregando...</h1>
+
+    <div class="details-grid">
+      <p><strong>Episódio:</strong> <span id="film-episode"></span></p>
+      <p><strong>Lançamento:</strong> <span id="film-release"></span></p>
+      <p><strong>Diretor(a):</strong> <span id="film-director"></span></p>
+      <p><strong>Produtor(es):</strong> <span id="film-producer"></span></p>
+    </div>
+
+    <div class="film-age">
+      <strong>Idade:</strong>
+      <span id="film-age"></span>
+    </div>
+
+    <div class="synopsis">
+      <h3>Sinopse</h3>
+      <p id="film-crawl"></p>
+    </div>
+
+    <div class="characters-section">
+      <h3>Personagens:</h3>
+      <ul class="characters-list" id="film-characters"></ul>
+    </div>
+
+    <div class="button-container">
+      <a href="index.html" class="back-button">Voltar ao Catálogo</a>
+      <button id="favoritar-btn" class="favorite-button">Adicionar aos Favoritos</button>
+    </div>
+  </div>
+
+  <script src="assets/js/filmDetails.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+
+</html>
